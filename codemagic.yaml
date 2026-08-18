@@ -8,10 +8,10 @@ workflows:
     environment:
       ios_signing:
         distribution_type: app_store
-        bundle_identifier: com.heghoetato.jgahohgiype
+        bundle_identifier: com.cefinercehyd.besghikolas
       vars:
         APP_STORE_APPLE_ID: 6802458682
-        BUNDLE_ID: 'com.heghoetato.jgahohgiype'
+        BUNDLE_ID: 'com.cefinercehyd.besghikolas'
         XCODE_WORKSPACE: 'VeraloraStories.xcworkspace'
         XCODE_SCHEME: 'VeraloraStories'
     scripts:
